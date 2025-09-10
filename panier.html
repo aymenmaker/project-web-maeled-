@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panier - MAELED</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MAELED</h1>
+    <a href="panier.html" class="panier-btn">Panier (<span id="panier-count">0</span>)</a>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="reservation.html">Réservation</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="panier-container">
+    <h1>Votre Panier</h1>
+    
+    <div class="panier-content">
+      <div id="panier-items" class="panier-items">
+        <p class="empty-cart">Votre panier est vide</p>
+      </div>
+
+      <div class="panier-summary">
+        <h3>Récapitulatif</h3>
+        <div class="summary-row">
+          <span>Sous-total:</span>
+          <span id="subtotal">0.00 €</span>
+        </div>
+        <div class="summary-row">
+          <span>Frais de service:</span>
+          <span>2.00 €</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total:</span>
+          <span id="total">2.00 €</span>
+        </div>
+        <button class="btn checkout-btn" disabled>Passer la commande</button>
+      </div>
+    </div>
+  </div>
+
+  <footer id="contact">
+    <div class="contact-info">
+      <h2>Contact</h2>
+      <p>Email : contact@maeled-restaurant.com</p>
+      <p>Numéro : 0606060606</p>
+      <p>Facebook : <a href="https://facebook.com/restau_maeled">restau_maeled</a></p>
+      <p>Instagram : <a href="https://instagram.com/restau_maeled">@restau_maeled</a></p>
+    </div>
+    <p class="copyright">&copy; 2025 MAELED. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
